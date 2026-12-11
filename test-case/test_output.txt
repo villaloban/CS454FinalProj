@@ -1,0 +1,28 @@
+brute force checks passed 265  failed: 0
+100 states, N = 100: 0.221 seconds
+
+
+Enter your choice: 1
+DFA file: ../dfas/ends_with_1.txt
+Enter N(0-300): 100
+Mistakes: 1166759255682665208161890708120 out of 2535301200456458802993406410751 strings
+Error percentage: 46.020538%
+
+Enter your choice: 1
+DFA file: ../dfas/counter_k10.txt
+Enter N(0-300): 100
+Mistakes: 86092428252955427339942724458 out of 2535301200456458802993406410751 strings
+Error percentage: 3.395748%
+
+Enter your choice: 1
+DFA file: ../dfas/counter_k24.txt
+Enter N(0-300): 100
+Mistakes: 1205576645642974332723442 out of 2535301200456458802993406410751 strings
+Error percentage: 0.000048%
+
+Enter your choice: 1
+DFA file: ../dfas/random_100.txt
+Enter N(0-300): 100
+Mistakes: 1266295315533032121779886774291 out of 2535301200456458802993406410751 strings
+Error percentage: 49.946543%
+
