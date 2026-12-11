@@ -55,7 +55,7 @@ def count_mistakes(delta, accepting, start, N):
                 mistakes = mistakes + accepted
 
             accepted = f[read0][i]
-            if s - 1 <= 0:
+            if s - 1 > 0:
                 mistakes = mistakes + (total - accepted)
             else:
                 mistakes = mistakes + accepted
